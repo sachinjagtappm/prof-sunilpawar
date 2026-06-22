@@ -50,6 +50,11 @@
             <!-- Book Showcase Card -->
             <div class="book-card">
                 <span class="badge published">Published Textbook</span>
+                <!-- Visual Book Cover Graphic Placeholder -->
+                <div class="book-cover-placeholder">
+                    <span class="cover-title">Electric Vehicle Technology</span>
+                    <span class="cover-author">Prof. Sunil Pawar</span>
+                </div>
                 <h3>Electric Vehicle Technology</h3>
                 <p class="publisher">Technical & Academic Publication</p>
                 <p class="book-desc">A comprehensive guide analyzing the design, power electronics, battery management, and future infrastructure demands of electric mobility.</p>
@@ -59,6 +64,11 @@
             <!-- Media Recognition Card -->
             <div class="book-card progress">
                 <span class="badge">Media Coverage</span>
+                <!-- Visual Newspaper Clip Placeholder -->
+                <div class="media-clip-placeholder">
+                    <span class="clip-logo">Maharashtra Times</span>
+                    <span class="clip-sub">News Feature Recognition</span>
+                </div>
                 <h3>Featured in Maharashtra Times</h3>
                 <p class="publisher">K.K. Wagh Polytechnic News Feature</p>
                 <p class="book-desc">Recognized in the prominent regional news daily for academic contributions, technological initiatives, and educational excellence under the KKW P banner.</p>
@@ -97,20 +107,22 @@
         </div>
     </section>
 
-    <!-- Academic Contact -->
+    <!-- Academic Contact Section with Formspree integration -->
     <section id="contact" class="contact-section">
         <h2>Academic & Editorial Inquiries</h2>
         <p>For textbook adoptions, research collaborations, or institutional interactions at K.K. Wagh Polytechnic, drop a message below.</p>
-        <form class="contact-form">
-            <input type="text" placeholder="Your Name / Institution" required>
-            <input type="email" placeholder="Your Email Address" required>
-            <select required>
+        
+        <!-- Replace "YOUR_FORMSPREE_ID_HERE" with your free endpoint ID from formspree.io to activate -->
+        <form class="contact-form" action="https://formspree.io" method="POST">
+            <input type="text" name="name" placeholder="Your Name / Institution" required>
+            <input type="email" name="email" placeholder="Your Email Address" required>
+            <select name="purpose" required>
                 <option value="" disabled selected>Purpose of Inquiry</option>
                 <option value="research">Research Collaboration</option>
                 <option value="publishing">Book Publishing / Distribution</option>
                 <option value="student">Student Project Guidance</option>
             </select>
-            <textarea placeholder="Your Detailed Message" rows="5" required></textarea>
+            <textarea name="message" placeholder="Your Detailed Message" rows="5" required></textarea>
             <button type="submit" class="btn">Submit Message</button>
         </form>
     </section>
@@ -119,6 +131,11 @@
     <footer>
         <p>&copy; 2026 Professor Sunil Pawar | K.K. Wagh Polytechnic, Nashik. All Academic Rights Reserved.</p>
     </footer>
+
+    <!-- Floating LinkedIn Connection Badge -->
+    <a href="https://linkedin.com" target="_blank" class="floating-linkedin">
+        Connect on LinkedIn ↗
+    </a>
 
 </body>
 </html>
