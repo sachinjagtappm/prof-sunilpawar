@@ -1,0 +1,326 @@
+/* Core Structural Layout and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Georgia', serif; /* Elegant typographic editorial feel */
+    background-color: #fcfbf7; /* Off-white warm page texture */
+    color: #2c3e50;
+}
+
+/* Institutional Navigation Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgba(252, 251, 247, 0.98);
+    border-bottom: 1px solid #e0dbcd;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #8b0000; /* Academic Crimson Tint */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #8b0000;
+}
+
+/* Sections Layout */
+section {
+    padding: 6rem 10%;
+}
+
+h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: #1a252f;
+    border-bottom: 2px solid #8b0000;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+/* Hero Academic Section */
+.hero-section {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    background-color: #1a252f; /* Deep Oxford Blue background */
+    color: #ffffff;
+    padding: 0 10%;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-content .highlight {
+    color: #dfb76c; /* Elegant Academic Gold tint */
+}
+
+.hero-content .subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 1.3rem;
+    color: #dfb76c;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content .tagline {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #bdc3c7;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #8b0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #a30000;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 1px solid #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Biography Alignment */
+.bio-container {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+.bio-container p {
+    margin-bottom: 1.5rem;
+}
+
+/* Books Grid Layout */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.book-card {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 6px;
+    border: 1px solid #e8e4d9;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.book-card.progress {
+    border-left: 4px dashed #dfb76c;
+    background-color: #fffdf9;
+}
+
+.badge {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #dfb76c;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.badge.published {
+    color: #8b0000;
+}
+
+.book-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.publisher {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 1rem;
+}
+
+.book-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.action-link {
+    color: #8b0000;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Article Publication Indexing */
+.pub-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.pub-item {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid #e8e4d9;
+}
+
+.pub-date {
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #8b0000;
+    min-width: 60px;
+}
+
+.pub-details h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.4rem;
+    font-weight: normal;
+}
+
+.journal {
+    color: #555;
+    margin-bottom: 0.4rem;
+}
+
+.doi {
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 0.8rem;
+}
+
+.download-btn {
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    color: #8b0000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Custom Interactive Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    margin: 0 auto;
+    gap: 1.2rem;
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #ccc7ba;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #8b0000;
+}
+
+/* Footer layout */
+footer {
+    background-color: #1a252f;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 2.5rem;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+}
+
+/* Mobile Responsiveness Layout */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem 5%;
+    }
+    .nav-links {
+        display: none; /* Keeps simple layout on mobile displays */
+    }
+    .hero-section {
+        height: auto;
+        padding: 8rem 5% 4rem 5%;
+    }
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+    section {
+        padding: 4rem 5%;
+    }
+    .pub-item {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
